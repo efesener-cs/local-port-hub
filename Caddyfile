@@ -1,0 +1,5 @@
+# Optional front door. Merge this into the existing Caddy configuration.
+http://localhost, http://127.0.0.1 {
+    bind 127.0.0.1 ::1
+    reverse_proxy 127.0.0.1:17670
+}
